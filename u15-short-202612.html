@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゴールを奪うためにボールを奪う｜U15 冬の2日間 BoS理論 非保持集中トレーニング - GRIT coaching</title>
+<meta name="description" content="小学6年生〜中学2年生対象。ボールを持たない時間に何を見て、いつ奪いに行くか――『BoS理論』著者・河岸貴が直接指導する冬の2日間。12/28・29、日本文化大学（東京都八王子市）で開催。">
+<meta name="robots" content="noindex">
+<style>
+/* Webフォント(スタンドアロン版の<link>の代替。@importはstyle先頭に置くこと) */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+JP:wght@400;500;700;900&display=swap');
+
+/* テーマCSSが p / h2 / img / a を直接指定してくる場合の打ち消し(保険) */
+.grit-u15-lp h1, .grit-u15-lp h2, .grit-u15-lp h3, .grit-u15-lp h4,
+.grit-u15-lp p, .grit-u15-lp ul, .grit-u15-lp li, .grit-u15-lp figure {
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font-style: normal;
+  font-family: inherit;
+  line-height: inherit;
+  border: none;
+}
+.grit-u15-lp a { color: inherit; text-decoration: none; }
+
+.grit-u15-lp {
+  --navy: #000032;   /* GRIT Blue(ブランドガイドライン準拠) */
+  --red: #EE0044;    /* アクセントカラー(強調・構造用) */
+  --red-deep: #C50038;
+  --amber: #FF7A1A;  /* CTA専用アクセント(U15のaccent-2と同色) */
+  --amber-deep: #E86A00;
+  --ink: #000032;
+  --muted: #5C5F7E;
+  --hairline: rgba(0, 0, 50, .16);
+  --tint: #F4F5F9;
+  --display: 'Anton', 'Noto Sans JP', sans-serif;
+}
+
+.grit-u15-lp * { margin: 0; padding: 0; box-sizing: border-box; }
+
+.grit-u15-lp {
+  font-family: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  color: var(--ink);
+  background: #E9EAF0;
+  line-height: 2;
+  -webkit-font-smoothing: antialiased;
+  padding-bottom: 84px; /* 固定CTAバーの逃げ */
+}
+
+.grit-u15-lp img { max-width: 100%; display: block; }
+
+.grit-u15-lp a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; border-radius: 2px; }
+
+.grit-u15-lp .page { max-width: 750px; margin: 0 auto; background: #fff; overflow-x: hidden; }
+
+
+/* ===== 出現アニメーション ===== */
+.grit-u15-lp.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+
+.grit-u15-lp.js .reveal.is-in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+.grit-u15-lp.js .reveal { opacity: 1; transform: none; transition: none; }
+
+}
+
+
+/* ===== 軸線(スパイン)とセクション見出し ===== */
+.grit-u15-lp .axis { width: 2px; height: 60px; margin: 0 auto; background: var(--navy); }
+
+.grit-u15-lp .sec-head { text-align: center; position: relative; padding-top: 22px; margin-bottom: 40px; }
+
+.grit-u15-lp .sec-head::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.grit-u15-lp .sec-head .en {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(40px, 9.6vw, 68px);
+  line-height: 1;
+  letter-spacing: .06em;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(0, 0, 50, .18);
+}
+
+.grit-u15-lp .sec-head .ja {
+  display: block;
+  font-size: clamp(20px, 4.6vw, 30px);
+  font-weight: 900;
+  letter-spacing: .14em;
+  margin-top: -0.9em;
+}
+
+
+/* 巨大1v1と重複するh1内テキストは視覚上のみ隠す */
+.grit-u15-lp .visually-hidden-vs {
+  position: absolute;
+  width: 1px; height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+
+/* ===== 両側ルール付きラベル ===== */
+.grit-u15-lp .flank {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: clamp(13px, 3vw, 18px);
+  font-weight: 700;
+  letter-spacing: .26em;
+}
+
+.grit-u15-lp .flank::before, .grit-u15-lp .flank::after { content: ""; width: 30px; height: 2px; background: var(--red); }
+
+
+/* ===== header ===== */
+.grit-u15-lp .site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--hairline);
+  padding: 14px 7%;
+  display: flex;
+  justify-content: center;
+}
+
+.grit-u15-lp .site-header img { height: 26px; width: auto; }
+
+
+/* ===== FV(ダークヒーロー) ===== */
+.grit-u15-lp .fv {
+  position: relative;
+  padding: 88px 7% 80px;
+  background: url(https://gritcoaching.co.jp/wp-content/uploads/2026/11/fv-duel.jpg) center 42%/cover no-repeat;
+  color: #fff;
+}
+
+.grit-u15-lp .fv::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,50,.62) 0%, rgba(0,0,50,.78) 50%, rgba(0,0,50,.92) 100%);
+}
+
+.grit-u15-lp .fv > * { position: relative; }
+
+.grit-u15-lp .fv__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(12px, 2.8vw, 17px);
+  font-weight: 700;
+  letter-spacing: .26em;
+}
+
+.grit-u15-lp .fv__eyebrow::before { content: ""; width: 34px; height: 2px; background: var(--red); flex-shrink: 0; }
+
+.grit-u15-lp .fv__title {
+  font-size: clamp(38px, 10.6vw, 76px);
+  font-weight: 900;
+  line-height: 1.25;
+  letter-spacing: .01em;
+  margin: 12px 0 26px;
+}
+
+.grit-u15-lp .fv__title .n {
+  font-family: var(--display);
+  font-size: 1.28em;
+  color: var(--red);
+  letter-spacing: .09em;
+  margin-right: .08em;
+  vertical-align: -.03em;
+}
+
+.grit-u15-lp .fv__lead {
+  font-size: clamp(16px, 3.8vw, 25px);
+  font-weight: 700;
+  line-height: 2.1;
+}
+
+/* 軸線を落ちる赤いドット(スクロールキュー) */
+.grit-u15-lp .axis.-drop { position: relative; }
+
+.grit-u15-lp .axis.-drop::after {
+  content: "";
+  position: absolute;
+  left: 50%; top: 0;
+  width: 8px; height: 8px;
+  margin-left: -4px;
+  border-radius: 50%;
+  background: var(--red);
+  animation: axisdrop 2.2s ease-in-out infinite;
+}
+
+@keyframes axisdrop {
+  0% { transform: translateY(-4px); opacity: 0; }
+  18% { opacity: 1; }
+  100% { transform: translateY(54px); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+.grit-u15-lp .axis.-drop::after { animation: none; display: none; }
+
+}
+
+
+/* ===== 会場カード ===== */
+.grit-u15-lp .schedule { padding: 0 7%; }
+
+.grit-u15-lp .venue {
+  border: 2px solid var(--navy);
+  background: #fff;
+  box-shadow: 10px 10px 0 #F7D9E2;
+  padding: 24px 6% 10px;
+  margin-bottom: 36px;
+}
+
+.grit-u15-lp .venue__head { display: flex; align-items: flex-start; gap: 12px; padding-bottom: 14px; }
+
+.grit-u15-lp .venue__head svg { width: 22px; height: 22px; fill: var(--red); flex-shrink: 0; margin-top: 9px; }
+
+.grit-u15-lp .venue__name { font-weight: 900; font-size: clamp(17px, 3.9vw, 26px); line-height: 1.6; }
+
+.grit-u15-lp .venue__name small { display: block; font-size: .6em; font-weight: 700; color: var(--muted); }
+
+.grit-u15-lp .venue__pref {
+  margin-left: auto;
+  flex-shrink: 0;
+  background: var(--red);
+  color: #fff;
+  font-size: clamp(11px, 2.4vw, 14px);
+  font-weight: 700;
+  letter-spacing: .1em;
+  padding: 3px 14px;
+  margin-top: 7px;
+}
+
+.grit-u15-lp .venue__row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 0;
+  border-top: 1px solid var(--hairline);
+}
+
+.grit-u15-lp .venue__row svg { width: 20px; height: 20px; fill: var(--navy); flex-shrink: 0; opacity: .75; }
+
+.grit-u15-lp .venue__date { font-weight: 900; font-size: clamp(17px, 4vw, 26px); letter-spacing: .06em; }
+
+.grit-u15-lp .venue__time {
+  font-family: var(--display);
+  font-size: clamp(19px, 4.4vw, 30px);
+  letter-spacing: .1em;
+  line-height: 1;
+}
+
+.grit-u15-lp .venue__grade {
+  margin-left: auto;
+  background: var(--navy);
+  color: #fff;
+  font-size: clamp(11px, 2.4vw, 14px);
+  font-weight: 700;
+  padding: 3px 12px;
+  white-space: nowrap;
+}
+
+/* 満員締切の行 */
+.grit-u15-lp .venue__row.-full .venue__time { text-decoration: line-through; color: var(--muted); }
+
+.grit-u15-lp .venue__row.-full .venue__grade { background: var(--muted); }
+
+.grit-u15-lp .venue__full {
+  background: var(--red);
+  color: #fff;
+  font-size: clamp(11px, 2.4vw, 14px);
+  font-weight: 700;
+  letter-spacing: .08em;
+  padding: 3px 12px;
+  white-space: nowrap;
+}
+
+/* ゲスト参加の行 */
+.grit-u15-lp .venue__row.-guest svg { fill: var(--amber-deep); opacity: 1; }
+
+.grit-u15-lp .venue__guest {
+  font-weight: 900;
+  color: var(--amber-deep);
+  font-size: clamp(13px, 3vw, 18px);
+  letter-spacing: .03em;
+  line-height: 1.5;
+}
+
+.grit-u15-lp .venue__guest b { color: var(--red); }
+
+.grit-u15-lp .venue__guest small { display: block; font-size: .7em; font-weight: 700; color: var(--muted); letter-spacing: .02em; }
+
+
+/* ===== CTA ===== */
+.grit-u15-lp .cta { padding: 16px 7% 56px; }
+
+.grit-u15-lp .cta a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: var(--navy);
+  background: var(--amber);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%);
+  padding: 20px 16px 22px;
+  transition: background .15s ease, transform .15s ease;
+}
+
+.grit-u15-lp .cta a:hover { background: var(--amber-deep); transform: translateY(-2px); }
+
+.grit-u15-lp .cta__sub { display: block; font-size: clamp(12px, 2.5vw, 16px); font-weight: 700; letter-spacing: .14em; }
+
+.grit-u15-lp .cta__main { display: block; font-size: clamp(19px, 4.4vw, 30px); font-weight: 900; letter-spacing: .05em; }
+
+.grit-u15-lp .cta__main::after { content: " ›"; }
+
+
+/* ===== 固定CTAバー ===== */
+.grit-u15-lp .sticky-cta {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  padding: 10px 4% calc(10px + env(safe-area-inset-bottom));
+  background: rgba(255, 255, 255, .92);
+  border-top: 1px solid var(--hairline);
+  backdrop-filter: blur(6px);
+  transform: translateY(110%);
+  transition: transform .35s ease;
+}
+
+.grit-u15-lp .sticky-cta.is-show { transform: none; }
+
+.grit-u15-lp .sticky-cta a {
+  width: min(680px, 100%);
+  text-align: center;
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: 900;
+  font-size: clamp(15px, 3.6vw, 20px);
+  letter-spacing: .05em;
+  background: var(--amber);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+  padding: 12px 18px;
+}
+
+.grit-u15-lp .sticky-cta a:hover { background: var(--amber-deep); }
+
+.grit-u15-lp .sticky-cta a small { font-weight: 700; font-size: .72em; margin-right: .8em; letter-spacing: .1em; }
+
+@media (prefers-reduced-motion: reduce) {
+.grit-u15-lp .sticky-cta { transition: none; }
+
+}
+
+
+/* ===== コンセプト ===== */
+.grit-u15-lp .concept { padding: 0 8%; text-align: center; }
+
+.grit-u15-lp .concept__title {
+  font-size: clamp(23px, 5.4vw, 38px);
+  font-weight: 900;
+  letter-spacing: .06em;
+  margin-bottom: 34px;
+}
+
+.grit-u15-lp .concept__title .k {
+  color: var(--red);
+  background: linear-gradient(transparent 85%, rgba(238, 0, 68, .25) 85%);
+}
+
+.grit-u15-lp .concept__lead {
+  font-size: clamp(19px, 4.5vw, 31px);
+  font-weight: 900;
+  line-height: 2.05;
+  margin-bottom: 32px;
+}
+
+.grit-u15-lp .concept__lead .u { background: linear-gradient(transparent 84%, var(--red) 84%); padding-bottom: 2px; }
+
+.grit-u15-lp .concept p:not(.concept__lead) {
+  font-size: clamp(14px, 3.2vw, 19px);
+  font-weight: 500;
+  text-align: left;
+  margin-bottom: 26px;
+}
+
+.grit-u15-lp .concept .accent { color: var(--red); font-weight: 700; }
+
+.grit-u15-lp .concept__quote {
+  background: var(--navy);
+  color: #fff;
+  text-align: left;
+  padding: 26px 7%;
+  margin-top: 36px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%);
+}
+
+.grit-u15-lp .concept__quote p { margin-bottom: 0 !important; }
+
+
+/* ===== ステートメント ===== */
+.grit-u15-lp .statement {
+  position: relative;
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  padding: 76px 7%;
+  margin-top: 64px;
+  overflow: hidden;
+}
+
+.grit-u15-lp .statement .pitch { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+.grit-u15-lp .statement > :not(.pitch) { position: relative; }
+
+.grit-u15-lp .statement__note {
+  font-size: clamp(14px, 3.2vw, 21px);
+  font-weight: 700;
+  letter-spacing: .12em;
+  opacity: .8;
+  margin-bottom: 20px;
+}
+
+.grit-u15-lp .statement__catch { font-size: clamp(23px, 5.4vw, 38px); font-weight: 900; line-height: 1.9; }
+
+.grit-u15-lp .statement__catch .k { color: var(--red); }
+
+
+/* ===== プログラム(Day 対峙) ===== */
+.grit-u15-lp .program { padding: 0 7%; }
+
+.grit-u15-lp .day {
+  padding: 30px 6% 30px;
+  position: relative;
+}
+
+.grit-u15-lp .day.-one { background: var(--navy); color: #fff; }
+
+.grit-u15-lp .day.-two { background: #fff; border: 2px solid var(--navy); }
+
+.grit-u15-lp .day__no { display: flex; align-items: baseline; gap: 16px; }
+
+.grit-u15-lp .day__no .d {
+  font-family: var(--display);
+  font-size: clamp(40px, 9.4vw, 66px);
+  line-height: 1;
+  color: var(--red);
+  letter-spacing: .04em;
+}
+
+.grit-u15-lp .day.-one .day__no .d { color: var(--red); }
+
+.grit-u15-lp .day__theme {
+  font-size: clamp(19px, 4.5vw, 30px);
+  font-weight: 900;
+  line-height: 1.8;
+  margin: 12px 0 4px;
+}
+
+.grit-u15-lp .day.-one .menu-item { border-top: 1px solid rgba(255,255,255,.18); }
+
+.grit-u15-lp .day.-two .menu-item { border-top: 1px solid var(--hairline); }
+
+.grit-u15-lp .menu-item { padding: 20px 0 4px; margin-top: 18px; }
+
+.grit-u15-lp .menu-item__head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+
+.grit-u15-lp .menu-item__no { font-family: var(--display); font-size: clamp(17px, 3.8vw, 24px); line-height: 1; color: var(--red); }
+
+.grit-u15-lp .day.-one .menu-item__no { color: var(--red); }
+
+.grit-u15-lp .menu-item__head h4 { font-size: clamp(16px, 3.6vw, 23px); font-weight: 900; letter-spacing: .04em; line-height: 1.6; }
+
+.grit-u15-lp .menu-item p { font-size: clamp(13px, 3vw, 18px); font-weight: 400; margin-bottom: 16px; }
+
+.grit-u15-lp .day.-one .menu-item p { color: rgba(255,255,255,.82); }
+
+.grit-u15-lp .day.-two .menu-item p { color: var(--muted); }
+
+.grit-u15-lp .vs {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  margin: -14px 0;
+}
+
+.grit-u15-lp .vs span {
+  width: 68px; height: 68px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  border: 5px solid #fff;
+  font-family: var(--display);
+  font-size: 24px;
+  letter-spacing: .04em;
+  display: grid;
+  place-items: center;
+}
+
+
+/* ===== スタッフ ===== */
+.grit-u15-lp .staff { padding: 0 7%; display: flex; gap: 6%; align-items: flex-start; }
+
+.grit-u15-lp .staff.-flip { flex-direction: row-reverse; }
+
+.grit-u15-lp .staff__photo {
+  width: 44%;
+  flex-shrink: 0;
+  background: var(--navy);
+  border: 2px solid var(--navy);
+}
+
+.grit-u15-lp .staff__photo img { width: 100%; filter: grayscale(1) contrast(1.15); mix-blend-mode: screen; }
+
+.grit-u15-lp .staff__info { min-width: 0; flex: 1; }
+
+.grit-u15-lp .staff__role {
+  font-size: clamp(12px, 2.7vw, 16px);
+  font-weight: 700;
+  letter-spacing: .22em;
+  color: var(--red);
+}
+
+.grit-u15-lp .staff__sub { font-size: clamp(13px, 3vw, 18px); font-weight: 700; color: var(--muted); line-height: 1.9; margin-top: 2px; }
+
+.grit-u15-lp .staff__name {
+  font-size: clamp(25px, 5.6vw, 38px);
+  font-weight: 900;
+  letter-spacing: .14em;
+  line-height: 1.5;
+  margin: 4px 0 6px;
+}
+
+.grit-u15-lp .staff__name .en {
+  display: block;
+  font-family: var(--display);
+  font-size: .38em;
+  font-weight: 400;
+  letter-spacing: .3em;
+  color: var(--muted);
+}
+
+.grit-u15-lp .h-label {
+  width: fit-content;
+  background: var(--navy);
+  color: #fff;
+  font-size: clamp(11px, 2.6vw, 15px);
+  font-weight: 700;
+  letter-spacing: .18em;
+  padding: 2px 14px;
+  margin: 22px 0 6px;
+}
+
+.grit-u15-lp .h-list { list-style: none; }
+
+.grit-u15-lp .h-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--hairline);
+  font-size: clamp(12px, 2.9vw, 17px);
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.grit-u15-lp .h-list .yr {
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: .95em;
+  letter-spacing: .05em;
+  color: var(--red);
+  flex-shrink: 0;
+  min-width: 5.2em;
+}
+
+
+/* ===== 保護者の声 ===== */
+.grit-u15-lp .voices { padding: 0 7%; }
+
+.grit-u15-lp .voices__catch {
+  text-align: center;
+  font-size: clamp(20px, 4.6vw, 32px);
+  font-weight: 900;
+  letter-spacing: .05em;
+  margin-bottom: 20px;
+}
+
+.grit-u15-lp .voices__catch .k {
+  color: var(--red);
+  background: linear-gradient(transparent 85%, rgba(238, 0, 68, .25) 85%);
+}
+
+.grit-u15-lp .voices__note {
+  font-size: clamp(12px, 2.9vw, 17px);
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+
+.grit-u15-lp .voice {
+  border: 2px solid var(--navy);
+  background: #fff;
+  padding: 22px 6% 18px;
+}
+
+.grit-u15-lp .voice + .voice { margin-top: 18px; }
+
+.grit-u15-lp .voice__tag {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  font-size: clamp(11px, 2.6vw, 15px);
+  font-weight: 700;
+  letter-spacing: .08em;
+  padding: 3px 12px;
+  margin-bottom: 12px;
+}
+
+.grit-u15-lp .voice__q { font-size: clamp(14px, 3.2vw, 19px); font-weight: 700; }
+
+.grit-u15-lp .voice__by {
+  margin-top: 10px;
+  font-size: clamp(11px, 2.6vw, 14px);
+  color: var(--muted);
+  text-align: right;
+}
+
+
+/* ===== 参加費用 ===== */
+.grit-u15-lp .price { text-align: center; padding: 0 7%; }
+
+.grit-u15-lp .price__amount { font-size: clamp(16px, 3.6vw, 24px); font-weight: 900; margin-bottom: 28px; }
+
+.grit-u15-lp .price__amount .num {
+  font-family: var(--display);
+  font-size: clamp(60px, 15vw, 110px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: .02em;
+  vertical-align: -.06em;
+  margin-right: .1em;
+}
+
+.grit-u15-lp .price__notes {
+  text-align: left;
+  border: 2px solid var(--navy);
+  border-left: 8px solid var(--red);
+  background: #fff;
+  padding: 20px 6%;
+}
+
+.grit-u15-lp .price__notes p { font-size: clamp(12px, 2.9vw, 17px); font-weight: 500; color: var(--muted); }
+
+
+/* ===== footer ===== */
+.grit-u15-lp .site-footer {
+  background: var(--navy);
+  text-align: center;
+  padding: 52px 7% 44px;
+  margin-top: 72px;
+}
+
+.grit-u15-lp .site-footer img { width: 72px; margin: 0 auto 28px; }
+
+.grit-u15-lp .site-footer p { font-size: clamp(10px, 2.2vw, 13px); letter-spacing: .06em; color: rgba(255,255,255,.75); }
+
+
+/* ===== モバイル ===== */
+@media (max-width: 560px) {
+.grit-u15-lp .staff, .grit-u15-lp .staff.-flip { flex-direction: column; gap: 20px; }
+
+.grit-u15-lp .staff__photo { width: 72%; margin: 0 auto; }
+
+}
+
+
+/* ===== U12短期2026冬: 追加 ===== */
+.grit-u15-lp .nb { display: inline-block; }
+
+.grit-u15-lp .topband { background: var(--red); color: #fff; text-align: center; font-size: clamp(12px, 3vw, 16px); font-weight: 700; letter-spacing: .12em; padding: 6px 12px; line-height: 1.7; }
+
+.grit-u15-lp .fv__title { font-size: clamp(30px, 8.6vw, 62px); }
+
+.grit-u15-lp .fv__title .n { font-family: inherit; font-size: 1.12em; letter-spacing: .02em; margin-right: 0; vertical-align: baseline; }
+
+.grit-u15-lp .fv__eyebrow { letter-spacing: .08em; line-height: 1.7; }
+
+.grit-u15-lp .fv__lead { font-size: clamp(14px, 3.5vw, 22px); line-height: 2; }
+
+.grit-u15-lp .fv__auth { display: inline-block; margin-top: 22px; border-top: 2px solid var(--red); padding-top: 12px; font-size: clamp(12px, 3vw, 17px); font-weight: 700; letter-spacing: .04em; line-height: 1.8; }
+
+.grit-u15-lp .ttl { font-size: clamp(20px, 5vw, 32px) !important; letter-spacing: .04em !important; line-height: 1.7; margin-top: 0 !important; padding: 8px 6% 0; }
+
+.grit-u15-lp .schedule__lead { font-size: clamp(13px, 3.1vw, 18px); font-weight: 500; margin-bottom: 28px; }
+
+.grit-u15-lp .venue__head { align-items: center; }
+
+.grit-u15-lp .venue__head svg { margin-top: 0; }
+
+.grit-u15-lp .venue__day { font-weight: 900; font-size: clamp(18px, 4.2vw, 26px); letter-spacing: .06em; border-top: 1px solid var(--hairline); padding-top: 12px; margin-top: 4px; }
+
+.grit-u15-lp .venue__day small { font-size: .6em; margin-left: .2em; }
+
+.grit-u15-lp .slots { list-style: none; margin: 8px 0 18px; }
+
+.grit-u15-lp .slot { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid var(--hairline); background: #fff; }
+
+.grit-u15-lp .slot + .slot { border-top: 0; }
+
+.grit-u15-lp .slot__grade { font-weight: 700; font-size: clamp(12px, 2.9vw, 16px); }
+
+.grit-u15-lp .slot__time { font-family: var(--display); letter-spacing: .02em; font-size: clamp(15px, 3.6vw, 20px); }
+
+.grit-u15-lp .slot__state { font-size: 13px; font-weight: 700; color: var(--red); }
+
+.grit-u15-lp .slot.is-full { background: var(--tint); color: var(--muted); }
+
+.grit-u15-lp .slot.is-full .slot__time { text-decoration: line-through; }
+
+.grit-u15-lp .slot.is-full .slot__state { color: var(--muted); }
+
+.grit-u15-lp .benefit { padding: 0 7%; text-align: center; }
+
+.grit-u15-lp .benefit__card { position: relative; background: #B4B4C8; padding: 22px 6% 18px; margin-bottom: 16px; }
+
+.grit-u15-lp .benefit__no { position: absolute; left: -8px; top: -12px; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; font-family: var(--display); line-height: 34px; font-size: 18px; }
+
+.grit-u15-lp .benefit__card h3 { font-size: clamp(17px, 4.2vw, 26px); font-weight: 900; letter-spacing: .04em; line-height: 1.6; margin-bottom: 6px; }
+
+.grit-u15-lp .benefit__card p { font-size: clamp(13px, 3.1vw, 18px); font-weight: 500; line-height: 1.9; }
+
+.grit-u15-lp .benefit__arrow { width: 0; height: 0; margin: 20px auto; border-left: 40px solid transparent; border-right: 40px solid transparent; border-top: 28px solid var(--navy); }
+
+.grit-u15-lp .benefit__close { font-size: clamp(14px, 3.3vw, 20px); font-weight: 700; line-height: 2; }
+
+.grit-u15-lp .benefit__close .k { color: var(--red); font-size: 1.5em; font-weight: 900; }
+
+.grit-u15-lp .prose { padding: 0 8%; }
+
+.grit-u15-lp .prose p { font-size: clamp(14px, 3.3vw, 19px); font-weight: 500; margin-bottom: 24px; }
+
+.grit-u15-lp .prose .u { background: linear-gradient(transparent 84%, var(--red) 84%); padding-bottom: 2px; font-weight: 900; }
+
+.grit-u15-lp .effects { padding: 0 7%; }
+
+.grit-u15-lp .eff { background: var(--navy); padding: 0 0 22px; margin-bottom: 22px; }
+
+.grit-u15-lp .eff__label { text-align: center; color: #fff; font-size: clamp(20px, 4.8vw, 30px); font-weight: 900; letter-spacing: .1em; padding: 14px 0; }
+
+.grit-u15-lp .eff__card { background: #fff; margin: 0 6%; padding: 14px 6% 8px; border-radius: 14px; }
+
+.grit-u15-lp .eff__item { margin-bottom: 14px; }
+
+.grit-u15-lp .eff__item h4 { color: var(--red); font-size: clamp(15px, 3.6vw, 21px); font-weight: 900; line-height: 1.6; }
+
+.grit-u15-lp .eff__item h4::before { content: "▪ "; }
+
+.grit-u15-lp .eff__item p { font-size: clamp(13px, 3vw, 17px); font-weight: 500; line-height: 1.9; }
+
+.grit-u15-lp .statement__catch { font-size: clamp(20px, 5vw, 34px); }
+
+.grit-u15-lp .program__lead { text-align: center; padding: 0 7%; margin-bottom: 30px; font-size: clamp(13px, 3.1vw, 18px); font-weight: 700; }
+
+.grit-u15-lp .final { text-align: center; padding: 0 8%; font-size: clamp(22px, 5.4vw, 38px); font-weight: 900; line-height: 1.8; margin-bottom: 8px; }
+
+.grit-u15-lp .voices__note { text-align: center; }
+
+.grit-u15-lp .voice__tag { letter-spacing: .08em; }
+
+
+/* ===== ゴールデンエイジ(u12-school から) ===== */
+.grit-u15-lp .goldenage { padding: 0 7% 8px; }
+
+.grit-u15-lp .goldenage__copy p { font-size: clamp(14px, 3.4vw, 18px); font-weight: 500; line-height: 2.1; margin-bottom: 18px; }
+
+.grit-u15-lp .goldenage__copy .u { background: linear-gradient(transparent 84%, var(--red) 84%); padding-bottom: 2px; font-weight: 700; }
+
+.grit-u15-lp .goldenage__copy .k { color: var(--red); font-weight: 900; }
+
+.grit-u15-lp .ga-fig { border: 2px solid var(--navy); background: #fff; padding: 24px 14px 16px; margin-top: 28px; }
+
+.grit-u15-lp .ga-fig svg { width: 100%; height: auto; display: block; }
+
+.grit-u15-lp .ga-legend { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin: 14px 0 0; padding: 0; font-size: clamp(12px, 2.8vw, 14px); font-weight: 700; }
+
+.grit-u15-lp .ga-legend li { display: flex; align-items: center; gap: 8px; }
+
+.grit-u15-lp .ga-legend .sw { width: 18px; height: 4px; border-radius: 2px; flex-shrink: 0; }
+
+.grit-u15-lp .ga-fig figcaption { margin-top: 12px; font-size: clamp(10px, 2.4vw, 12px); color: var(--muted); text-align: center; }
+
+.grit-u15-lp .cta__main { font-size: clamp(17px, 4.4vw, 30px); letter-spacing: .03em; }
+
+.grit-u15-lp .benefit__card p, .grit-u15-lp .benefit__close { font-size: clamp(12.5px, 3vw, 18px); }
+
+.grit-u15-lp .venue__name { overflow-wrap: anywhere; min-width: 0; }
+
+.grit-u15-lp .eff__item h4 { text-wrap: balance; }
+/* ===== U15短期2026冬: 追加 ===== */
+.grit-u15-lp .fv__title { font-size: clamp(26px, 7.4vw, 58px); }
+.grit-u15-lp .fv { background-image: url(https://gritcoaching.co.jp/wp-content/plugins/grit-top2026/top2026/images/course-u15.webp); }
+.grit-u15-lp .venue__tag { display: inline-block; vertical-align: middle; margin-left: .8em; background: var(--red); color: #fff; font-family: var(--display); font-weight: 400; font-size: .62em; letter-spacing: .08em; padding: 1px 10px; line-height: 1.6; }
+.grit-u15-lp .slot.-sub { background: var(--tint); color: var(--muted); }
+.grit-u15-lp .slot.-lecture { background: #FDEEF2; }
+.grit-u15-lp .slot__grade { line-height: 1.5; }
+.grit-u15-lp .bos { padding: 0 7%; }
+.grit-u15-lp .bos__copy p { font-size: clamp(14px, 3.4vw, 18px); font-weight: 500; line-height: 2.1; margin-bottom: 18px; }
+.grit-u15-lp .bos__copy .u { background: linear-gradient(transparent 84%, var(--red) 84%); padding-bottom: 2px; font-weight: 700; }
+.grit-u15-lp .bos__copy .k { color: var(--red); font-weight: 900; }
+.grit-u15-lp .bos__book { display: flex; align-items: center; gap: 6%; border: 2px solid var(--navy); background: var(--tint); padding: 18px 6%; margin: 10px 0 36px; }
+.grit-u15-lp .bos__book img { width: 34%; max-width: 180px; box-shadow: 6px 6px 0 rgba(0,0,50,.15); }
+.grit-u15-lp .bos__book p { font-size: clamp(13px, 3vw, 18px); font-weight: 500; line-height: 1.8; }
+.grit-u15-lp .bos__must { display: inline-block; margin-top: 8px; background: var(--red); color: #fff; font-weight: 700; font-size: .85em; padding: 2px 10px; line-height: 1.7; }
+.grit-u15-lp .bos__label { text-align: center; font-weight: 900; font-size: clamp(15px, 3.6vw, 22px); margin-bottom: 18px; }
+.grit-u15-lp .bos__steps { list-style: none; }
+.grit-u15-lp .bos__steps li { display: flex; gap: 16px; align-items: flex-start; background: var(--navy); color: #fff; padding: 18px 6%; }
+.grit-u15-lp .bos__steps li + li { margin-top: 10px; }
+.grit-u15-lp .bos__no { font-family: var(--display); font-size: clamp(26px, 6vw, 40px); line-height: 1; color: var(--red); flex-shrink: 0; }
+.grit-u15-lp .bos__steps h3 { font-size: clamp(18px, 4.2vw, 26px); font-weight: 900; letter-spacing: .1em; line-height: 1.4; margin-bottom: 4px; }
+.grit-u15-lp .bos__steps p { font-size: clamp(13px, 3vw, 17px); color: rgba(255,255,255,.85); line-height: 1.9; }
+.grit-u15-lp .day__no { flex-wrap: wrap; }
+.grit-u15-lp .day__date { font-size: clamp(13px, 3vw, 18px); font-weight: 700; letter-spacing: .04em; }
+.grit-u15-lp .menu-item__no { min-width: 2.2em; }
+.grit-u15-lp .program__note { padding: 14px 7% 0; font-size: clamp(11px, 2.6vw, 14px); color: var(--muted); }
+.grit-u15-lp .h-list li { display: list-item; list-style: none; padding-left: 1em; text-indent: -1em; }
+.grit-u15-lp .h-list li:not(:has(.yr))::before { content: "▪ "; color: var(--red); }
+.grit-u15-lp .h-list li:has(.yr) { display: flex; padding-left: 0; text-indent: 0; }
+
+</style>
+</head>
+<body style="margin:0">
+<main class="lp-main">
+<div class="grit-u15-lp">
+<!-- LP-BODY-START -->
+<div class="page">
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <img decoding="async" src="https://gritcoaching.co.jp/wp-content/uploads/2026/11/logo-h-navy.png" alt="GRIT coaching">
+  </header>
+  <p class="topband">冬の短期集中トレーニング｜小学6年生〜中学2年生</p>
+
+  <!-- FV -->
+  <div class="fv">
+    <p class="fv__eyebrow">「守備をがんばれ」と言われるだけになっていませんか？</p>
+    <h1 class="fv__title"><span class="nb">ゴールを守るため</span><span class="nb">ではなく、</span><br><span class="nb"><span class="n">ゴールを奪うため</span>に</span><br><span class="nb">ボールを奪う。</span></h1>
+    <p class="fv__lead">ボールを持っていない時間に、何を見て、いつ奪いに行くか――<span class="nb">ドイツで磨かれた〈BoS理論〉の</span><span class="nb">「非保持」を、2日間で身につける。</span></p>
+    <p class="fv__auth">『現代サッカーの教科書 BoS理論』著者・河岸 貴が直接指導</p>
+  </div>
+
+  <!-- 開催日程・場所 -->
+  <section>
+    <div class="axis -drop" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">SCHEDULE</span>
+      <h2 class="ja">開催日程・場所</h2>
+    </div>
+    <div class="schedule">
+      <p class="schedule__lead reveal">日本文化大学（東京都八王子市）で、12月28日・29日の2日間連続で行います。対象は小学6年生〜中学2年生です。2日目は午前・午後のトレーニングに加え、河岸による講義があります（講義と昼食は大学内の施設を利用します）。定員は22名（フィールドプレイヤー20名・ゴールキーパー2名）、先着順です。</p>
+      <div class="venue reveal">
+        <div class="venue__head"><svg viewBox="0 0 24 24"><path d="M12 2C7.6 2 4 5.6 4 10c0 5.4 7 11.5 7.3 11.8.4.3 1 .3 1.4 0C13 21.5 20 15.4 20 10c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg><p class="venue__name">日本文化大学<small>東京都八王子市</small></p></div>
+        <p class="venue__day">12/28<small>(月)</small><span class="venue__tag">DAY 1</span></p>
+        <ul class="slots">
+          <li class="slot"><span class="slot__grade">トレーニング</span><span class="slot__time">14:00〜16:00</span><span class="slot__state">120分</span></li>
+        </ul>
+        <p class="venue__day">12/29<small>(火)</small><span class="venue__tag">DAY 2</span></p>
+        <ul class="slots">
+          <li class="slot"><span class="slot__grade">トレーニング（午前）</span><span class="slot__time">10:00〜12:00</span><span class="slot__state">120分</span></li>
+          <li class="slot -sub"><span class="slot__grade">昼食休憩（各自持参）</span><span class="slot__time">12:00〜13:00</span><span class="slot__state"></span></li>
+          <li class="slot -lecture"><span class="slot__grade">講義（BoS理論）</span><span class="slot__time">13:00〜14:00</span><span class="slot__state">60分</span></li>
+          <li class="slot"><span class="slot__grade">トレーニング（午後）</span><span class="slot__time">14:00〜16:00</span><span class="slot__state">120分</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta reveal">
+    <a class="cta-btn" href="https://gritcoaching.co.jp/u15-short-202612/thanks/">
+      <span class="cta__sub">＼ LINEから簡単申し込み ／</span>
+      <span class="cta__main"><span class="nb">短期集中トレーニングに</span><span class="nb">申し込む</span></span>
+    </a>
+  </div>
+
+  <!-- 参加すると -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">BENEFIT</span>
+      <h2 class="ja">この2日間に参加すると</h2>
+    </div>
+    <div class="benefit">
+      <div class="benefit__card reveal"><span class="benefit__no">1</span><h3>"いつ奪いに行くか"が分かります</h3><p>ボールの位置を基準に、<br><span class="nb">寄せるか・待つかを</span><span class="nb">自分で判断できるようになります。</span></p></div>
+      <div class="benefit__card reveal"><span class="benefit__no">2</span><h3>奪った瞬間に、ゴールへ向かえます</h3><p>守ってから攻めるのではなく、<br><span class="nb">奪う時点で</span><span class="nb">次の攻撃が始まっている状態をつくれます。</span></p></div>
+      <div class="benefit__arrow reveal" aria-hidden="true"></div>
+      <p class="benefit__close reveal"><span class="nb">指示を待たずに、</span><span class="nb">ピッチの状況を読んで自ら動ける</span><br><span class="k">「インテリジェンス」</span>が身につきます！</p>
+    </div>
+  </section>
+
+  <!-- 問題提起 -->
+  <section class="problem-sec">
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">PROBLEM</span>
+      <h2 class="ja ttl"><span class="nb">「守備をがんばれ」では、</span><span class="nb">ボールは奪えません。</span></h2>
+    </div>
+    <div class="prose">
+      <p class="reveal">中学年代に入ると、相手は速く、強く、賢くなります。「もっと寄せろ」「球際で負けるな」と言われても、どこに立ち、いつ行けばいいのかまでは教わっていない。<br>だから、1人で突っ込んではがされる。下がりすぎて自由にさせる。気づけば、ボールを追いかけるだけの時間が増えていきます。</p>
+      <p class="reveal">日本では、守備は「ゴールを守る」「失点しない」ためのものとして教わることがほとんどです。その発想のままでは、どうしても受け身（パッシブ）になります。</p>
+      <p class="reveal">原因は、気持ちや運動量ではありません。<span class="u">ボールを奪うための原則</span>を、言葉で教わったことがないからです。<br>チームの練習だけでは、ボールを持っていない時間の考え方まで教わる機会は、なかなかありません。</p>
+    </div>
+  </section>
+
+  <!-- BoS理論 -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">BoS THEORY</span>
+      <h2 class="ja ttl"><span class="nb">ボールを奪う時間も、</span><span class="nb">「攻撃」だ。</span></h2>
+    </div>
+    <div class="bos">
+      <div class="bos__copy reveal">
+        <p>〈BoS理論〉（Das Ballorientierte Spiel＝ボールにオリエンテーションするプレー）は、河岸 貴がドイツで20年かけて学んできたサッカー理論です。サッカーの目的は、ゴールを決めること。だからBoS理論では、局面を「攻撃と守備」に分けず、<span class="u">ボール保持時と非保持時</span>として捉えます。</p>
+        <p>相手がボールを持っている時間は、守る時間ではなく<span class="k">「ボールを奪う攻撃」</span>の時間。ゴールを取られないための守備ではなく、ゴールを取るために逆算した非保持を、2日間で身につけます。</p>
+      </div>
+      <div class="bos__book reveal">
+        <img decoding="async" src="https://gritcoaching.co.jp/wp-content/plugins/grit-top2026/top2026/images/bos-book.webp" alt="河岸貴『現代サッカーの教科書 BoS理論』">
+        <p>河岸 貴 著<br><b>『現代サッカーの教科書 BoS理論』</b><br><span class="bos__must">参加前に必ずお読みください</span></p>
+      </div>
+      <p class="bos__label reveal">何を基準に動くのか。見る順番はいつも同じです。</p>
+      <ol class="bos__steps">
+        <li class="reveal"><span class="bos__no">01</span><div><h3>ボール</h3><p>まず、ボールがどこにあり、どんな状況か。ボールに近い選手から、ボールに向かって動きます。</p></div></li>
+        <li class="reveal"><span class="bos__no">02</span><div><h3>味方</h3><p>次に、味方との距離。全員でボールの方向へスライドし、コンパクトになってボールサイドで数的優位をつくります。</p></div></li>
+        <li class="reveal"><span class="bos__no">03</span><div><h3>相手</h3><p>最後に、相手。パスコースに入り込み、閉じ、トラップ際を狙って、奪った瞬間にゴールへ向かいます。</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 身につくこと -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">EFFECT</span>
+      <h2 class="ja ttl"><span class="nb">「非保持」が分かると、</span><span class="nb">試合でこう変わる</span></h2>
+    </div>
+    <div class="effects">
+      <div class="eff reveal"><p class="eff__label">守備面</p><div class="eff__card"><div class="eff__item"><h4><span class="nb">奪いに行く</span><span class="nb">タイミングが分かる</span></h4><p>ボールの位置と味方の距離を見て、「今行く」「まだ待つ」を判断できるようになります。突っ込んではがされる回数が減ります。</p></div><div class="eff__item"><h4><span class="nb">1対1で</span><span class="nb">責任を持てる</span></h4><p>ボール際の激しさと、自分が止めるという責任感。中学年代から求められる"戦う姿勢"を、原則とセットで身につけます。</p></div></div></div>
+      <div class="eff reveal"><p class="eff__label">攻撃面</p><div class="eff__card"><div class="eff__item"><h4><span class="nb">奪った瞬間に、</span><span class="nb">前を向ける</span></h4><p>奪う前から次の攻撃を準備しているため、ボールを奪ったあと迷わずゴールへ直線的に向かえるようになります。</p></div><div class="eff__item"><h4><span class="nb">守備から</span><span class="nb">ゴールが生まれる</span></h4><p>高い位置で奪えるほど、ゴールは近くなります。守備の時間が、得点のチャンスをつくる時間に変わります。</p></div></div></div>
+      <div class="eff reveal"><p class="eff__label">精神・意識面</p><div class="eff__card"><div class="eff__item"><h4><span class="nb">守備が</span><span class="nb">楽しくなる</span></h4><p>「失点しないため」ではなく「ゴールを奪うため」に守るから、受け身ではなくアクティブに、主体的にボールを奪いに行けるようになります。</p></div><div class="eff__item"><h4><span class="nb">自分で考えて</span><span class="nb">選べる</span></h4><p>「なぜ今そこに立ったのか」を自分の言葉で説明できるようになります。この"自ら判断する力"は、ピッチを離れても残ります。</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- トレーニング内容 -->
+  <div class="statement">
+    <p class="statement__note reveal">BoS理論の著者による直接指導で</p>
+    <p class="statement__catch reveal">ボールを持たない時間の<br><span class="k">『奪うための頭の使い方』</span>を<br>身につける</p>
+  </div>
+  <section style="padding-top: 0;">
+    <div class="axis" aria-hidden="true" style="height: 48px;"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">PROGRAM</span>
+      <h2 class="ja ttl"><span class="nb">1日目は原則を知る。</span><span class="nb">2日目は対人で使う。</span></h2>
+    </div>
+    <p class="program__lead reveal">個人 → グループ → チームへと段階的に広げ、<br>最後は必ずゲーム形式で理解度を確かめます。</p>
+    <div class="program">
+      <div class="day -one reveal">
+        <p class="day__no"><span class="d">DAY 1</span><span class="day__date">12/28(月) 14:00〜16:00</span></p>
+        <h3 class="day__theme">非保持の原則を<br>ボール回しの中で知る</h3>
+        <div class="menu-item">
+          <div class="menu-item__head"><span class="menu-item__no">01</span><h4>非保持に着目したロンド</h4></div>
+          <p>鳥かご（ロンド）を、ボールを"回す側"ではなく"奪う側"の視点で行います。ボールの位置に合わせて、誰が寄せ、誰がパスコースを消すのか。ボール・味方・相手の順に見る習慣をつくります。</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__head"><span class="menu-item__no">02</span><h4>ポゼッショントレーニング</h4></div>
+          <p>人数とエリアを広げながら、個人の判断をグループ、チームの動きへと発展させます。コンパクトさを保つ距離感と、ボールサイドで数的優位をつくる動き方を身につけます。</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__head"><span class="menu-item__no">03</span><h4>ゲーム</h4></div>
+          <p>試合形式で、その日の原則を使ってみます。ゲーム後は、奪いに行く判断ができていたかを全員で振り返ります。</p>
+        </div>
+      </div>
+      <div class="vs reveal" aria-hidden="true"><span>VS</span></div>
+      <div class="day -two reveal">
+        <p class="day__no"><span class="d">DAY 2</span><span class="day__date">12/29(火) 10:00〜16:00</span></p>
+        <h3 class="day__theme">ボール際で奪い切り、<br>ゴールへ向かう</h3>
+        <div class="menu-item">
+          <div class="menu-item__head"><span class="menu-item__no">AM</span><h4>対人トレーニング（1対1・ボール際）</h4></div>
+          <p>スペースを限定した1対1で、ボール際の激しさと「自分が止める」という責任感を徹底します。寄せる速さ、体の向き、奪ったあとの一歩目まで、ひとつずつ仕込みます。</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__head"><span class="menu-item__no">LEC</span><h4>講義：BoS理論で「非保持」を言葉にする</h4></div>
+          <p>河岸 貴が、ボールへのオリエンテーションやゾーンごとの役割など、午前のトレーニングで体験したことを言葉と図で整理します。「なぜそう動くのか」が分かると、試合での再現性が上がります。</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item__head"><span class="menu-item__no">PM</span><h4>グループ戦術 ＋ ゲーム</h4></div>
+          <p>講義で整理した原則を、グループ・チームでの奪い方に落とし込み、最後はゲーム形式で確認します。奪ってゴールを決める喜びを感じながら、2日間の学びを試合で出せる形にして終えます。</p>
+        </div>
+      </div>
+    </div>
+    <p class="program__note reveal">※当日の参加人数や理解度に応じて、メニューの順番や内容を調整する場合があります。</p>
+  </section>
+
+  <div class="cta reveal">
+    <a class="cta-btn" href="https://gritcoaching.co.jp/u15-short-202612/thanks/">
+      <span class="cta__sub">＼ LINEから簡単申し込み ／</span>
+      <span class="cta__main"><span class="nb">短期集中トレーニングに</span><span class="nb">申し込む</span></span>
+    </a>
+  </div>
+
+  <!-- 直接指導 -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">SPECIAL COACH</span>
+      <h2 class="ja">BoS理論の著者が直接指導</h2>
+    </div>
+    <p class="concept__title reveal" style="text-align:center; padding: 0 8%;">ドイツで20年学んだ<br><span class="k">「ボールを奪う攻撃」</span>を<br>ピッチで直接伝えます</p>
+    <div class="staff reveal">
+      <div class="staff__photo"><img decoding="async" src="https://gritcoaching.co.jp/wp-content/plugins/grit-top2026/top2026/images/kawagishi.webp" alt="河岸貴"></div>
+      <div class="staff__info">
+        <p class="staff__role">短期スクール特別コーチ</p>
+        <p class="staff__name">河岸 貴</p>
+        <p class="staff__sub">元VfBシュトゥットガルト育成コーチ<br>『現代サッカーの教科書 BoS理論』著者</p>
+        <p class="h-label">プロフィール</p>
+        <ul class="h-list">
+          <li>ドイツに20年滞在し、ブンデスリーガの育成現場でサッカー理論と指導法を学ぶ</li>
+          <li>サッカー季刊誌『フットボール批評』で連載「現代サッカーの教科書」を執筆</li>
+          <li>GRITcoaching U15インテリジェンスのカリキュラムを監修</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- コーチ -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">COACH</span>
+      <h2 class="ja">元Jリーガーがともに指導</h2>
+    </div>
+    <div class="staff -flip reveal">
+      <div class="staff__photo"><img decoding="async" src="https://gritcoaching.co.jp/wp-content/uploads/2026/11/profile-hosaki.jpg" alt="保﨑淳"></div>
+      <div class="staff__info">
+        <p class="staff__role">通期スクールメインコーチ</p>
+        <p class="staff__name">保﨑 淳</p>
+        <p class="staff__sub">元Jリーガー</p>
+        <p class="h-label">クラブ経歴</p>
+        <ul class="h-list">
+          <li><span class="yr">2009-2011</span>水戸ホーリーホック</li>
+          <li><span class="yr">2012-2013</span>ザスパ草津</li>
+          <li><span class="yr">2014</span>ツエーゲン金沢</li>
+          <li><span class="yr">2016-2018</span>SC相模原</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 保護者の声 -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">VOICES</span>
+      <h2 class="ja">参加したご家庭から届いた声</h2>
+    </div>
+    <div class="voices">
+      <p class="voices__note reveal">2026年7月〈U-15 短期集中トレーニング〉参加者アンケートより（掲載同意をいただいた回答を抜粋）</p>
+      <div class="voice reveal">
+        <p class="voice__tag">奪う判断</p>
+        <p class="voice__q">「守備で出る、出ないの判断基準が分かったと言っていました。」</p>
+        <p class="voice__by">— 参加者アンケートより</p>
+      </div>
+      <div class="voice reveal">
+        <p class="voice__tag">頭の使い方</p>
+        <p class="voice__q">「本人曰く、サッカーの一つ一つの動作に意味があるということがわかった、とのことです。周りをどう見るか、どこにいればいいのか、ということを具体的に教えてもらったように思います。」</p>
+        <p class="voice__by">— 参加者アンケートより</p>
+      </div>
+      <div class="voice reveal">
+        <p class="voice__tag">考える量</p>
+        <p class="voice__q">「頭が疲れている様子だったこと。考えることが多すぎたと言っていた事。見ているよりもプレー速度が早いよって教えてくれた事。」</p>
+        <p class="voice__by">— 参加者アンケートより</p>
+      </div>
+      <div class="voice reveal">
+        <p class="voice__tag">姿勢</p>
+        <p class="voice__q">「プレーに対する姿勢が変わりました。」</p>
+        <p class="voice__by">— 参加者アンケートより</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参加費用 -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">PRICE</span>
+      <h2 class="ja">参加費用</h2>
+    </div>
+    <div class="price reveal">
+      <p class="price__amount"><span class="num">22,000</span>円（税込）</p>
+      <div class="price__notes">
+        <p>※2日間（講義を含む）の参加費です。</p>
+        <p>※2日目は昼食休憩があります。昼食は各自ご持参ください（大学内の施設で昼食をとれます）。</p>
+        <p>※定員22名（フィールドプレイヤー20名・ゴールキーパー2名）。先着順のため、お早めにお申し込みください。</p>
+        <p>※参加にあたり、河岸 貴『現代サッカーの教科書 BoS理論』を事前に必ずお読みください（書籍は各自でご購入ください）。当日はこの本の内容をもとにトレーニングと講義を行います。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- スクール代表 -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <div class="sec-head reveal">
+      <span class="en" aria-hidden="true">REPRESENTATIVE</span>
+      <h2 class="ja">スクール代表</h2>
+    </div>
+    <div class="staff -flip reveal">
+      <div class="staff__photo"><img decoding="async" src="https://gritcoaching.co.jp/wp-content/uploads/2026/11/profile-tsujio.jpg" alt="辻尾真二"></div>
+      <div class="staff__info">
+        <p class="staff__name">辻尾 真二<span class="en">TSUJIO SHINJI</span></p>
+        <p class="staff__sub">元プロサッカー選手。<br>グリットコーチング・ジャパン<br>株式会社代表</p>
+        <p class="h-label">クラブ経歴</p>
+        <ul class="h-list">
+          <li><span class="yr">2008-2012</span>清水エスパルス</li>
+          <li><span class="yr">2012</span>サンフレッチェ広島</li>
+          <li><span class="yr">2013</span>大分トリニータ</li>
+          <li><span class="yr">2014-2016</span>ツエーゲン金沢</li>
+          <li><span class="yr">2017-2018</span>SC相模原</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最後の CTA -->
+  <section>
+    <div class="axis" aria-hidden="true"></div>
+    <p class="final reveal">"守らされる"から、<br><span class="nb">ゴールを奪いに行く</span><span class="nb">選手へ。</span></p>
+  </section>
+  <div class="cta reveal">
+    <a class="cta-btn" href="https://gritcoaching.co.jp/u15-short-202612/thanks/">
+      <span class="cta__sub">＼ LINEから簡単申し込み ／</span>
+      <span class="cta__main"><span class="nb">短期集中トレーニングに</span><span class="nb">申し込む</span></span>
+    </a>
+  </div>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <img decoding="async" src="https://gritcoaching.co.jp/wp-content/uploads/2026/11/logo-v-white.png" alt="GRIT coaching">
+    <p>Copyright © 2026 GRIT COACHING JAPAN Inc. All Rights Reserved.</p>
+  </footer>
+
+</div>
+
+<!-- 固定CTAバー -->
+<div class="sticky-cta" id="gritU15StickyCta">
+  <a class="cta-btn" href="https://gritcoaching.co.jp/u15-short-202612/thanks/"><small>＼ LINEから簡単申し込み ／</small>短期集中トレーニングに申し込む</a>
+</div>
+<!-- LP-BODY-END -->
+</div>
+</main>
+<script>
+(function () {
+  var root = document.querySelector('.grit-u15-lp');
+  if (!root) return;
+  root.classList.add('js'); /* JS有効時のみ出現アニメを有効化 */
+
+  // スクロール出現
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  root.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+  // 固定CTAバー(最初のCTAを過ぎたら表示し、最後のCTAが画面に入ったら隠す)
+  var bar = document.getElementById('gritU15StickyCta');
+  var ctas = root.querySelectorAll('.cta');
+  if (bar && ctas.length) {
+    var firstCta = ctas[0];
+    var lastCta = ctas[ctas.length - 1];
+    var updateBar = function () {
+      var passed = firstCta.getBoundingClientRect().bottom < 0;
+      var atEnd = lastCta.getBoundingClientRect().top < window.innerHeight;
+      bar.classList.toggle('is-show', passed && !atEnd);
+    };
+    window.addEventListener('scroll', updateBar, { passive: true });
+    window.addEventListener('resize', updateBar);
+  }
+})();</script>
+</body>
+</html>
