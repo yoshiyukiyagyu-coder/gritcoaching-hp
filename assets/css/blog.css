@@ -1,0 +1,778 @@
+/* ブログ一覧・記事ページ（main.css の後に読み込む） */
+
+/* ===== PAGE HERO ===== */
+.page-hero {
+  background: var(--color-main);
+  color: var(--color-white);
+  padding: 150px 5% 72px;
+}
+
+.page-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 32px;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-white);
+}
+
+.breadcrumb li {
+  list-style: none;
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 8px;
+}
+
+.page-hero-title {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.page-hero-lead {
+  max-width: 36em;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.9;
+}
+
+/* ===== BLOG ARCHIVE ===== */
+.blog-archive {
+  padding: 80px 5% 100px;
+}
+
+.blog-archive-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.blog-pickup a {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 72px;
+  padding-bottom: 72px;
+  border-bottom: 1px solid #e3e3ea;
+}
+
+.blog-pickup .blog-thumb {
+  aspect-ratio: 3/2;
+}
+
+.blog-pickup-label {
+  font-family: var(--font-en);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+}
+
+.blog-pickup .blog-title {
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.blog-excerpt {
+  font-size: 0.9rem;
+  line-height: 1.9;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.blog-pickup:hover .blog-thumb img {
+  transform: scale(1.05);
+}
+
+.blog-pickup:hover .blog-title {
+  color: var(--color-accent);
+}
+
+.blog-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.blog-meta .blog-tag {
+  margin-bottom: 0;
+}
+
+.blog-archive .blog-card .blog-excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 768px) {
+  .blog-pickup a {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 48px;
+    padding-bottom: 48px;
+  }
+}
+
+/* ===== POST ===== */
+.post-hero {
+  padding-bottom: 160px;
+}
+
+.post-hero-inner {
+  max-width: 880px;
+}
+
+.post-hero .blog-meta {
+  margin-bottom: 20px;
+}
+
+.post-hero .blog-date {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.post-title {
+  font-size: clamp(1.5rem, 3.6vw, 2.5rem);
+  font-weight: 900;
+  line-height: 1.45;
+  text-wrap: balance;
+  margin-bottom: 32px;
+}
+
+.post-author-mini {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.85rem;
+}
+
+.post-author-mini img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.post-author-mini span {
+  display: block;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+}
+
+.post-cover {
+  max-width: 1040px;
+  margin: -120px auto 0;
+  padding: 0 5%;
+}
+
+.post-cover img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.post-body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 64px 5% 80px;
+  font-size: 1.0625rem;
+  line-height: 2;
+  color: #22223a;
+}
+
+.post-body > * + * {
+  margin-top: 1.4em;
+}
+
+.post-body h2 {
+  position: relative;
+  margin-top: 2.8em;
+  padding: 0 0 16px;
+  font-size: clamp(1.3rem, 2.6vw, 1.6rem);
+  font-weight: 900;
+  line-height: 1.5;
+  color: var(--color-main);
+  border-bottom: 2px solid var(--color-main);
+}
+
+.post-body h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 64px;
+  height: 2px;
+  background: var(--color-accent);
+}
+
+.post-body h3 {
+  margin-top: 2.2em;
+  padding-left: 16px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--color-main);
+  border-left: 4px solid var(--color-accent);
+}
+
+.post-body ul {
+  list-style: none;
+  padding: 24px 28px;
+  background: var(--color-gray-light);
+}
+
+.post-body ul li {
+  position: relative;
+  padding-left: 1.2em;
+}
+
+.post-body ul li + li {
+  margin-top: 6px;
+}
+
+.post-body ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.85em;
+  width: 6px;
+  height: 6px;
+  background: var(--color-accent);
+}
+
+.post-body a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* 執筆者表記（記事本文の先頭） */
+.post-body .author-byline {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.post-body .author-career {
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.post-body .author-career summary {
+  cursor: pointer;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.post-body .author-career ul {
+  margin-top: 12px;
+  padding: 16px 20px;
+}
+
+/* 本文中の無料体験の案内 */
+.post-body .cta-free-trial {
+  margin-top: 3em;
+  padding: 40px;
+  background: var(--color-main);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+}
+
+.post-body .cta-free-trial h2 {
+  margin-top: 0;
+  color: var(--color-white);
+  border-bottom-color: rgba(255, 255, 255, 0.3);
+}
+
+.post-body .cta-free-trial p + p {
+  margin-top: 1em;
+}
+
+.post-body .cta-free-trial a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 16px 32px;
+  background: var(--color-accent);
+  color: var(--color-white);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  transition: opacity var(--transition);
+}
+
+.post-body .cta-free-trial a:hover {
+  opacity: 0.85;
+}
+
+/* よくあるご質問 */
+.post-body .faq-section {
+  margin-top: 3em;
+}
+
+.post-body .faq-item {
+  margin-top: 16px;
+  padding: 24px 28px;
+  border: 1px solid #e3e3ea;
+}
+
+.post-body .faq-item h3 {
+  margin: 0 0 12px;
+  padding: 0 0 0 40px;
+  border: none;
+  position: relative;
+}
+
+.post-body .faq-item h3::before,
+.post-body .faq-item p::before {
+  position: absolute;
+  left: 0;
+  font-family: var(--font-en);
+  font-weight: 900;
+}
+
+.post-body .faq-item h3::before {
+  content: "Q";
+  color: var(--color-accent);
+}
+
+.post-body .faq-item p {
+  position: relative;
+  padding-left: 40px;
+  font-size: 0.95rem;
+}
+
+.post-body .faq-item p::before {
+  content: "A";
+  color: var(--color-main);
+}
+
+@media (max-width: 600px) {
+  .post-hero {
+    padding-bottom: 96px;
+  }
+
+  .post-cover {
+    margin-top: -64px;
+  }
+
+  .post-body {
+    font-size: 1rem;
+  }
+
+  .post-body .cta-free-trial {
+    padding: 28px 20px;
+  }
+
+  .post-body ul,
+  .post-body .faq-item {
+    padding: 20px;
+  }
+}
+
+/* ===== AUTHOR CARD ===== */
+.post-author {
+  max-width: 760px;
+  margin: 0 auto 100px;
+  padding: 0 5%;
+}
+
+.post-author-card {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 28px;
+  padding: 32px;
+  background: var(--color-gray-light);
+}
+
+.post-author-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.post-author-card .section-label {
+  margin-bottom: 4px;
+}
+
+.post-author-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.post-author-role {
+  font-size: 0.8rem;
+  color: var(--color-accent);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.post-author-bio {
+  font-size: 0.85rem;
+  line-height: 1.9;
+  color: #555;
+}
+
+@media (max-width: 600px) {
+  .post-author-card {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+}
+
+/* ===== RELATED ===== */
+.post-related {
+  background: var(--color-gray-light);
+  padding: var(--section-padding);
+}
+
+.post-related-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* アイキャッチのない記事 */
+.post-hero--plain {
+  padding-bottom: 72px;
+}
+
+/* ===== PAGINATION ===== */
+.pagination .nav-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 64px;
+}
+
+.pagination .page-numbers {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #d6d6e0;
+  font-family: var(--font-en);
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: background var(--transition), color var(--transition);
+}
+
+.pagination .page-numbers.current,
+.pagination a.page-numbers:hover {
+  background: var(--color-main);
+  border-color: var(--color-main);
+  color: var(--color-white);
+}
+
+.pagination .screen-reader-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* ===== CONTACT（お問い合わせ：法人向けフォーム＋保護者向け LINE 案内） ===== */
+.contact-page {
+  padding: 72px 5% 100px;
+}
+
+.contact-inner {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.contact-parent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 40px;
+  padding: 28px 32px;
+  margin-bottom: 72px;
+  background: var(--color-gray-light);
+  border-left: 4px solid var(--color-accent);
+}
+
+.contact-parent-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: 6px;
+}
+
+.contact-parent-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.contact-parent-text {
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.contact-line-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+  padding: 16px 28px;
+  background: #06c755;
+  color: var(--color-white);
+  font-weight: 700;
+  border-radius: 4px;
+  transition: opacity var(--transition);
+}
+
+.contact-line-btn:hover {
+  opacity: 0.85;
+}
+
+.contact-form-header {
+  margin-bottom: 32px;
+}
+
+.contact-form-area .mw_wp_form > form > p:first-child {
+  font-size: 0.875rem;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.contact-form-area table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid #ddd;
+  margin-bottom: 40px;
+}
+
+.contact-form-area tr {
+  border-bottom: 1px solid #ddd;
+}
+
+.contact-form-area td {
+  padding: 20px 0;
+  vertical-align: top;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+
+.contact-form-area td:first-child {
+  width: 30%;
+  padding-right: 24px;
+  padding-top: 30px;
+  font-weight: 700;
+}
+
+.contact-form-area td:first-child::after {
+  content: "必須";
+  display: inline-block;
+  margin-left: 10px;
+  padding: 1px 8px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--color-white);
+  background: var(--color-accent);
+  border-radius: 2px;
+  vertical-align: 2px;
+}
+
+/* 確認画面では入力欄がないので「必須」は出さない */
+.contact-form-area .mw_wp_form_confirm td:first-child::after {
+  content: none;
+}
+
+.contact-form-area .mw_wp_form_confirm td:first-child {
+  padding-top: 20px;
+}
+
+.contact-form-area input[type="text"],
+.contact-form-area input[type="email"],
+.contact-form-area input[type="tel"],
+.contact-form-area textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--color-main);
+  background: var(--color-white);
+  border: 1px solid #c8c8d0;
+  border-radius: 4px;
+}
+
+.contact-form-area textarea {
+  min-height: 200px;
+  resize: vertical;
+}
+
+.contact-form-area input:focus,
+.contact-form-area textarea:focus {
+  outline: 2px solid var(--color-main);
+  outline-offset: 1px;
+  border-color: var(--color-main);
+}
+
+.contact-form-area .error {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  color: var(--color-accent);
+}
+
+.contact-form-area .t-center {
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.contact-form-area .sp {
+  display: none;
+}
+
+.contact-form-area .form-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.contact-form-area .form-btns input[type="submit"],
+.contact-form-area .form-btns button {
+  min-width: 260px;
+  padding: 18px 32px;
+  font: inherit;
+  font-weight: 700;
+  color: var(--color-white);
+  background: var(--color-accent);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity var(--transition);
+}
+
+/* 確認画面の「戻る」ボタン */
+.contact-form-area .form-btns input[name="submitBack"] {
+  color: var(--color-main);
+  background: var(--color-white);
+  border: 1px solid var(--color-main);
+}
+
+.contact-form-area .form-btns input[type="submit"]:hover {
+  opacity: 0.85;
+}
+
+.contact-form-area .mw_wp_form_complete {
+  padding: 40px 0;
+  text-align: center;
+  line-height: 2;
+}
+
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 48px 5% 72px;
+  }
+
+  .contact-parent {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 24px 20px;
+    margin-bottom: 56px;
+  }
+
+  .contact-line-btn {
+    min-width: 0;
+  }
+
+  .contact-form-area table,
+  .contact-form-area tbody,
+  .contact-form-area tr,
+  .contact-form-area td {
+    display: block;
+    width: 100%;
+  }
+
+  .contact-form-area td {
+    padding: 0 0 16px;
+  }
+
+  .contact-form-area td:first-child,
+  .contact-form-area .mw_wp_form_confirm td:first-child {
+    width: 100%;
+    padding: 18px 0 8px;
+  }
+
+  .contact-form-area .sp {
+    display: inline;
+  }
+
+  .contact-form-area .form-btns input[type="submit"] {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* ===== AUTHOR PAGE ===== */
+.author-profile-page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 80px 5% 0;
+}
+
+.author-profile-page .post-author-card img {
+  border-radius: 50%;
+}
+
+.author-career {
+  margin-top: 20px;
+  font-size: 0.85rem;
+}
+
+.author-career dt {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.author-career ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  line-height: 1.9;
+  color: #555;
+}
+
+.author-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.author-links a {
+  color: var(--color-main);
+  border-bottom: 1px solid var(--color-accent);
+}
+
+.author-posts .blog-header {
+  margin-bottom: 40px;
+}

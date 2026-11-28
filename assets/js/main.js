@@ -9,16 +9,51 @@ function initHeader() {
   const menuBtn = header.querySelector('.header-menu-btn');
   const nav = header.querySelector('.header-nav');
 
+  // スクロールのたびにクラスを付け外しせず、状態が変わったときだけ切り替える
+  let isScrolled = null;
+  let headerTicking = false;
+  const updateHeader = () => {
+    const next = window.scrollY > 50;
+    if (next !== isScrolled) {
+      isScrolled = next;
+      header.classList.toggle('scrolled', next);
+    }
+    headerTicking = false;
+  };
+  updateHeader();
   window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 50);
+    if (!headerTicking) {
+      headerTicking = true;
+      requestAnimationFrame(updateHeader);
+    }
   }, { passive: true });
 
+  // スマホのメニュー：開閉・ボタンの表示（≡ / ×）・後ろのページのスクロール止めをまとめて切り替える
+  const setMenu = (open) => {
+    nav.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+    document.body.classList.toggle('menu-open', open);
+  };
+
   menuBtn.addEventListener('click', () => {
-    nav.classList.toggle('open');
+    setMenu(!nav.classList.contains('open'));
   });
 
   nav.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => nav.classList.remove('open'));
+    link.addEventListener('click', () => setMenu(false));
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) {
+      setMenu(false);
+      menuBtn.focus();
+    }
+  });
+
+  // 画面を回転・拡大してパソコン幅になったら閉じておく
+  window.matchMedia('(min-width: 769px)').addEventListener('change', (e) => {
+    if (e.matches) setMenu(false);
   });
 }
 function initCarousel() {
@@ -62,17 +97,40 @@ function initCarousel() {
   });
 }
 function initScrollFade() {
+  const hero = document.querySelector('.hero');
   const heroBg = document.querySelector('.hero-bg');
   const heroContent = document.querySelector('.hero-content');
 
-  if (!heroBg || !heroContent) return;
+  if (!hero || !heroBg || !heroContent) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // スマホ（LINEなどのアプリ内ブラウザを含む）では、スクロールに合わせて
+  // 背景を動かすとカクつくので、演出を止めて普通にスクロールさせる
+  if (window.matchMedia('(hover: none), (pointer: coarse), (max-width: 768px)').matches) {
+    heroBg.style.willChange = 'auto';
+    return;
+  }
 
-  window.addEventListener('scroll', () => {
+  let heroHeight = hero.offsetHeight;
+  let ticking = false;
+
+  // スクロールごとに計算せず、描画のタイミングに合わせて1回だけ動かす
+  function update() {
     const scrollY = window.scrollY;
-    const heroHeight = document.querySelector('.hero').offsetHeight;
     if (scrollY < heroHeight) {
-      heroBg.style.transform = `scale(1.05) translateY(${scrollY * 0.3}px)`;
+      heroBg.style.transform = `translate3d(0, ${scrollY * 0.3}px, 0) scale(1.05)`;
       heroContent.style.opacity = Math.max(0, 1 - (scrollY / heroHeight) * 1.5);
     }
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(update);
+    }
   }, { passive: true });
+
+  window.addEventListener('resize', () => {
+    heroHeight = hero.offsetHeight;
+  });
 }
