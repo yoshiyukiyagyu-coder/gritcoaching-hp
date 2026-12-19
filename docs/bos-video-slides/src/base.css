@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; }
+body {
+  background: #000032;
+  color: #fff;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  position: relative;
+}
+.title { position: absolute; left: 110px; top: 56px; font-size: 68px; font-weight: 800; letter-spacing: .02em; }
+.sub { position: absolute; left: 114px; top: 142px; font-size: 26px; font-weight: 600; color: #c9cbe6; }
+svg { position: absolute; left: 0; top: 0; }
+svg text { font-family: "Hiragino Sans", sans-serif; fill: #fff; }
+.w8 { font-weight: 800; }
+.w6 { font-weight: 600; }
+.w3 { font-weight: 300; }

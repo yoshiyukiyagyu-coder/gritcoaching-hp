@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head>
+<body>
+<div class="title">ゲーゲンプレスは4つの層</div>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fff"/>
+    </marker>
+  </defs>
+  <!-- pitch (attacking half, opponent goal on the right) -->
+  <rect x="140" y="190" width="1640" height="830" fill="#3c3e52"/>
+  <g fill="none" stroke="#c8c9d6" stroke-width="3" opacity=".75">
+    <rect x="160" y="210" width="1600" height="790"/>
+    <line x1="420" y1="210" x2="420" y2="1000"/>
+    <path d="M420,470 A135,135 0 0,1 420,740"/>
+    <rect x="1500" y="395" width="260" height="420"/>
+    <rect x="1665" y="500" width="95" height="210"/>
+    <path d="M1500,540 A95,95 0 0,0 1500,670"/>
+  </g>
+  <!-- horizontal thirds (dashed, like the book) -->
+  <g stroke="#c8c9d6" stroke-width="2" stroke-dasharray="10 10" opacity=".45">
+    <line x1="160" y1="430" x2="1760" y2="430"/>
+    <line x1="160" y1="780" x2="1760" y2="780"/>
+  </g>
+
+  <!-- zone boxes -->
+  <g fill="none" stroke="#fff" stroke-width="7">
+    <rect x="190" y="560" width="400" height="420"/>
+    <rect x="590" y="560" width="1150" height="420"/>
+  </g>
+  <rect x="1290" y="755" width="450" height="225" fill="none" stroke="#e60012" stroke-width="8"/>
+
+  <!-- labels with dashed leaders -->
+  <g stroke="#fff" stroke-width="3" stroke-dasharray="8 8">
+    <line x1="390" y1="420" x2="390" y2="560"/>
+    <line x1="900" y1="450" x2="900" y2="560"/>
+    <line x1="1515" y1="545" x2="1515" y2="755"/>
+  </g>
+  <rect x="215" y="300" width="350" height="120" fill="#0a0a1e"/>
+  <text x="390" y="350" text-anchor="middle" class="w8" font-size="36">「ゾーン3」</text>
+  <text x="390" y="398" text-anchor="middle" class="w8" font-size="30">リスクマネジメント</text>
+
+  <rect x="690" y="330" width="420" height="120" fill="#0a0a1e"/>
+  <text x="900" y="380" text-anchor="middle" class="w8" font-size="36">「ゾーン2」</text>
+  <text x="900" y="428" text-anchor="middle" class="w8" font-size="30">空間的リスクマネジメント</text>
+
+  <rect x="1330" y="425" width="370" height="120" fill="#e60012"/>
+  <text x="1515" y="475" text-anchor="middle" class="w8" font-size="36">「ゾーン1」</text>
+  <text x="1515" y="523" text-anchor="middle" class="w8" font-size="30">数的同数マンツーマン</text>
+
+  <!-- players: red = our team (pressing), light = opponent -->
+  <g id="opp" fill="#d9dae6" stroke="#000032" stroke-width="3">
+    <circle cx="1660" cy="870" r="17"/>
+    <circle cx="1560" cy="940" r="17"/>
+    <circle cx="1460" cy="820" r="17"/>
+    <circle cx="1180" cy="640" r="17"/>
+    <circle cx="960" cy="870" r="17"/>
+    <circle cx="760" cy="700" r="17"/>
+    <circle cx="420" cy="860" r="17"/>
+    <circle cx="300" cy="935" r="17"/>
+  </g>
+  <g fill="#e60012" stroke="#fff" stroke-width="3">
+    <!-- zone1 -->
+    <circle cx="1605" cy="830" r="19"/>
+    <circle cx="1520" cy="905" r="19"/>
+    <circle cx="1420" cy="855" r="19"/>
+    <!-- zone2 -->
+    <circle cx="1240" cy="700" r="19"/>
+    <circle cx="1100" cy="850" r="19"/>
+    <circle cx="880" cy="640" r="19"/>
+    <circle cx="860" cy="920" r="19"/>
+    <!-- zone3 -->
+    <circle cx="330" cy="640" r="19"/>
+    <circle cx="455" cy="885" r="19"/>
+    <circle cx="335" cy="960" r="19"/>
+  </g>
+  <!-- ball -->
+  <circle cx="1690" cy="895" r="11" fill="#fff" stroke="#000" stroke-width="2"/>
+  <!-- zone1 attacking arrows -->
+  <g stroke="#fff" stroke-width="4" marker-end="url(#ah)">
+    <line x1="1620" y1="845" x2="1648" y2="862"/>
+  </g>
+
+  <!-- zone3 callouts -->
+  <rect x="215" y="575" width="190" height="46" fill="#fff"/>
+  <text x="310" y="608" text-anchor="middle" class="w8" font-size="26" style="fill:#000032">カバーリング</text>
+  <rect x="215" y="700" width="190" height="46" fill="#fff"/>
+  <text x="310" y="733" text-anchor="middle" class="w8" font-size="26" style="fill:#000032">マンツーマン</text>
+  <line x1="330" y1="746" x2="380" y2="860" stroke="#fff" stroke-width="3"/>
+
+  <!-- legend / zone 4 -->
+  <circle cx="1310" cy="230" r="13" fill="#e60012" stroke="#fff" stroke-width="3"/>
+  <text x="1335" y="241" class="w6" font-size="26">自分たち</text>
+  <circle cx="1490" cy="230" r="13" fill="#d9dae6" stroke="#000032" stroke-width="3"/>
+  <text x="1515" y="241" class="w6" font-size="26">相手</text>
+  <text x="140" y="1062" class="w8" font-size="30">＋「ゾーン4」GK＝最後の砦</text>
+  <text x="1780" y="1062" text-anchor="end" class="w3" font-size="20" style="fill:#9fa2cc">河岸貴『サッカー「BoS理論」』4章 図1「BoS的ゲーゲンプレス」の構造をもとに作図</text>
+</svg>
+</body></html>

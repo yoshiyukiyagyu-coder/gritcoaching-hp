@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head>
+<body>
+<div class="title">「野球のようなサッカー」</div>
+<svg width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fff"/>
+    </marker>
+    <marker id="ahs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fff"/>
+    </marker>
+  </defs>
+
+  <!-- ===== book figure: 日本のサッカー ===== -->
+  <!-- frame lines like the book -->
+  <line x1="90" y1="205" x2="1270" y2="205" stroke="#5a5c8f" stroke-width="2"/>
+  <line x1="1270" y1="205" x2="1270" y2="1030" stroke="#5a5c8f" stroke-width="2"/>
+
+  <rect x="560" y="235" width="360" height="80" fill="#2b2d6e" stroke="#fff" stroke-width="2"/>
+  <text x="740" y="288" text-anchor="middle" class="w8" font-size="34">日本のサッカー</text>
+  <line x1="740" y1="315" x2="740" y2="368" stroke="#fff" stroke-width="5" marker-end="url(#ah)"/>
+
+  <text x="740" y="410" text-anchor="middle" class="w8" font-size="34">野球のようなサッカー</text>
+  <text x="740" y="455" text-anchor="middle" class="w8" font-size="34">受け身のサッカー</text>
+  <polyline points="535,395 450,395 450,520" fill="none" stroke="#fff" stroke-width="5"/>
+  <polyline points="945,395 1060,395 1060,520" fill="none" stroke="#fff" stroke-width="5"/>
+
+  <!-- 攻撃 pentagon -->
+  <polygon points="450,520 580,614 530,768 370,768 320,614" fill="#3a3c7c" stroke="#fff" stroke-width="3"/>
+  <text x="450" y="680" text-anchor="middle" class="w8" font-size="48">攻撃</text>
+  <!-- 守備 circle -->
+  <circle cx="1060" cy="660" r="135" fill="#3a3c7c" stroke="#fff" stroke-width="3"/>
+  <text x="1060" y="677" text-anchor="middle" class="w8" font-size="48">守備</text>
+
+  <!-- dotted arrows between -->
+  <line x1="910" y1="610" x2="605" y2="610" stroke="#fff" stroke-width="5" stroke-dasharray="3 11" stroke-linecap="round" marker-end="url(#ahs)"/>
+  <line x1="580" y1="720" x2="910" y2="720" stroke="#fff" stroke-width="5" stroke-dasharray="3 11" stroke-linecap="round" marker-end="url(#ahs)"/>
+  <text x="755" y="657" text-anchor="middle" class="w6" font-size="26">ペナルティエリア</text>
+  <text x="755" y="692" text-anchor="middle" class="w6" font-size="26">手前間での攻防</text>
+
+  <!-- elbow from 攻撃 up to the "few" box -->
+  <polyline points="345,750 240,750 240,370" fill="none" stroke="#fff" stroke-width="12" marker-end="url(#ah)"/>
+  <rect x="100" y="235" width="420" height="120" fill="#000032" stroke="#fff" stroke-width="2"/>
+  <text x="310" y="280" text-anchor="middle" class="w8" font-size="26">シュート、得点チャンス、</text>
+  <text x="310" y="313" text-anchor="middle" class="w8" font-size="26">ペナルティエリア前＆</text>
+  <text x="310" y="346" text-anchor="middle" class="w8" font-size="26">ゴール前の攻防が少ない</text>
+  <text x="240" y="860" text-anchor="middle" class="w8" font-size="84" style="fill:#ff4d5a">?</text>
+
+  <rect x="560" y="880" width="640" height="84" fill="#2b2d6e" stroke="#fff" stroke-width="2"/>
+  <text x="880" y="934" text-anchor="middle" class="w8" font-size="32">リスク回避・管理にオリエンテーション</text>
+  <text x="96" y="1062" class="w3" font-size="20" style="fill:#9fa2cc">河岸貴『サッカー「BoS理論」』図3「日本のサッカー」をもとに作図</text>
+
+  <!-- ===== right column: 切り替え ===== -->
+  <rect x="1330" y="235" width="510" height="150" fill="#e60012"/>
+  <text x="1585" y="300" text-anchor="middle" class="w8" font-size="38">切り替え＝</text>
+  <text x="1585" y="355" text-anchor="middle" class="w8" font-size="38">保持と非保持の切り替え</text>
+
+  <text x="1350" y="460" class="w6" font-size="26" style="fill:#c9cbe6">ボールを失った瞬間</text>
+  <rect x="1330" y="485" width="510" height="190" fill="#2b2d6e"/>
+  <text x="1360" y="540" class="w8" font-size="30">日本</text>
+  <text x="1360" y="595" class="w8" font-size="36">いかに速く</text>
+  <text x="1360" y="645" class="w8" font-size="36">戻るか</text>
+
+  <rect x="1330" y="705" width="510" height="190" fill="none" stroke="#e60012" stroke-width="4"/>
+  <text x="1360" y="760" class="w8" font-size="30" style="fill:#ff4d5a">BoS</text>
+  <text x="1360" y="815" class="w8" font-size="36">いかに速く奪って、</text>
+  <text x="1360" y="865" class="w8" font-size="36">ゴールするか</text>
+</svg>
+</body></html>

@@ -1,0 +1,71 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=block");
+:root {
+  --navy: #000032; --navy2: #0c0c3c; --navy3: #16164a; --light: #f3f4f8; --ink: #000032;
+  --red: #ff4646; --sky: #a9c4ff; --muted: #c9cde8; --gray: #6b6f86;
+  --pitch: #1e5b2c; --pitch-b: #2f7a40; --yellow: #ffe14d;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--navy); }
+body { font-family: "Noto Sans JP", "Hiragino Sans", sans-serif; }
+.slide { position: absolute; inset: 0; width: 1920px; height: 1080px; display: none; overflow: hidden; }
+.slide.on { display: block; }
+.dark { background: var(--navy); color: #fff; }
+.light { background: var(--light); color: var(--ink); }
+.abs { position: absolute; }
+
+/* header bar on light pages */
+.hbar { position: absolute; left: 0; top: 0; right: 0; height: 84px; background: var(--navy); color: #fff;
+  font-size: 21px; font-weight: 700; letter-spacing: .22em; padding: 28px 58px; }
+.pno { position: absolute; right: 58px; top: 30px; font-size: 20px; color: var(--muted); font-weight: 500; }
+.dark .pno { top: 72px; }
+.foot { position: absolute; left: 58px; bottom: 34px; font-size: 18px; color: var(--gray); }
+.dark .foot { color: #8a8fb3; }
+.credit { position: absolute; right: 58px; bottom: 34px; font-size: 17px; color: var(--gray); }
+.dark .credit { color: #8a8fb3; }
+
+.eyebrow { position: absolute; left: 90px; font-size: 22px; font-weight: 700; letter-spacing: .25em; }
+.dark .eyebrow { top: 76px; color: var(--sky); }
+.light .eyebrow { top: 140px; color: var(--red); }
+.title { position: absolute; left: 88px; font-size: 60px; font-weight: 900; line-height: 1.25; }
+.dark .title { top: 122px; }
+.light .title { top: 184px; }
+.lead { position: absolute; left: 90px; font-size: 25px; font-weight: 500; }
+.dark .lead { top: 222px; color: var(--sky); }
+.light .lead { top: 282px; color: #4a4e66; }
+.lead b { font-weight: 900; }
+.dark .lead b { color: #fff; }
+.light .lead b { color: var(--ink); }
+
+/* panels */
+.pitchp { position: absolute; background: var(--pitch); border: 3px solid var(--pitch-b); border-radius: 10px; overflow: hidden; }
+.navyp { position: absolute; background: var(--navy2); border: 2px solid #23235a; border-radius: 10px; overflow: hidden; }
+.cap { position: absolute; left: 26px; top: 20px; font-size: 19px; font-weight: 700; letter-spacing: .22em; color: #fff; z-index: 2; }
+.pnote { position: absolute; left: 26px; bottom: 24px; font-size: 22px; color: #fff; font-weight: 500; line-height: 1.6; z-index: 2; }
+.pnote em { font-style: normal; color: var(--yellow); font-weight: 900; }
+svg text { font-family: "Noto Sans JP", "Hiragino Sans", sans-serif; }
+
+/* numbered cards */
+.card { position: absolute; border-radius: 6px; padding: 26px 30px 26px 34px; }
+.dark .card { background: var(--navy2); border-left: 7px solid var(--red); }
+.dark .card.hl { background: #2a0c2e; }
+.light .card { background: #fff; border-left: 7px solid var(--ink); box-shadow: 0 4px 18px rgba(0,0,50,.08); }
+.light .card.r { border-left-color: var(--red); }
+.card .no { position: absolute; left: 30px; top: 22px; font-size: 62px; font-weight: 900; color: var(--red); line-height: 1; }
+.card .ct { font-size: 33px; font-weight: 900; line-height: 1.3; }
+.dark .card .ct { color: var(--sky); }
+.dark .card.hl .ct { color: #ff8a8a; }
+.card .cx { margin-top: 10px; font-size: 23px; line-height: 1.6; }
+.dark .card .cx { color: #d6d9f0; }
+.light .card .cx { color: #4a4e66; }
+.card.n .ct, .card.n .cx { margin-left: 112px; }
+.card .ey { font-size: 18px; font-weight: 700; letter-spacing: .2em; color: var(--red); margin-bottom: 6px; }
+
+.takehome { position: absolute; background: var(--navy); color: #fff; border-radius: 8px; padding: 26px 40px 26px 110px; }
+.takehome .q { position: absolute; left: 36px; top: 26px; font-size: 64px; color: var(--sky); font-weight: 900; line-height: 1; }
+.takehome .te { font-size: 18px; font-weight: 700; letter-spacing: .22em; color: var(--sky); }
+.takehome .tt { font-size: 32px; font-weight: 900; margin-top: 6px; }
+
+.pill { display: inline-block; border: 1.5px solid #8a8fb3; border-radius: 30px; padding: 8px 24px; font-size: 21px; font-weight: 700; letter-spacing: .12em; margin-right: 14px; color: #fff; }
+.redbar { position: absolute; left: 0; width: 16px; background: var(--red); }
+.logo-card { position: absolute; background: #fff; border-radius: 12px; padding: 18px 34px; box-shadow: 0 6px 24px rgba(0,0,0,.4); }
+.logo-card img { height: 72px; display: block; }

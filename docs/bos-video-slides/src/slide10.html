@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head>
+<body>
+<div class="title">ボールを奪うプレーの循環</div>
+<div class="sub">Der Kreislauf des Ballgewinnspiel（デア・クライスラウフ・デス・バルゲヴィンシュピール）</div>
+<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <g id="arcs"></g>
+
+  <!-- Pressing (top) -->
+  <rect x="740" y="205" width="440" height="165" fill="#e60012"/>
+  <text x="960" y="272" text-anchor="middle" class="w6" font-size="60">Pressing</text>
+  <text x="960" y="315" text-anchor="middle" class="w6" font-size="30">bzw. Gegenpress</text>
+  <text x="960" y="353" text-anchor="middle" class="w8" font-size="26">プレス or ゲーゲンプレス</text>
+
+  <!-- right: Fallen -->
+  <g text-anchor="middle">
+    <text x="1500" y="440" class="w6" font-size="34">Kein Druck auf dem Ball,</text>
+    <text x="1500" y="482" class="w6" font-size="34">Kein Zugriff</text>
+    <text x="1500" y="528" class="w6" font-size="30">=Fallen (bzw. diagonal)</text>
+    <text x="1500" y="578" class="w8" font-size="28">ボールにプレッシャーがなく</text>
+    <text x="1500" y="615" class="w8" font-size="28">ハマっていないとき</text>
+    <text x="1500" y="655" class="w8" font-size="28" style="fill:#ff4d5a">＝帰陣 or ダイアゴナルに帰陣</text>
+  </g>
+
+  <!-- left: BoS Raumverteidigung -->
+  <g text-anchor="middle">
+    <text x="420" y="440" class="w6" font-size="34">BoS Raumverteidigung</text>
+    <text x="420" y="482" class="w6" font-size="28">=Kompaktheit, Höhe gewinnen,</text>
+    <text x="420" y="520" class="w6" font-size="28">auf Pressing Auslöser warten</text>
+    <text x="420" y="575" class="w8" font-size="30">BoS的ゾーンディフェンス</text>
+    <text x="420" y="615" class="w8" font-size="28" style="fill:#ff4d5a">＝コンパクト＆ハイラインを保ち、</text>
+    <text x="420" y="652" class="w8" font-size="28" style="fill:#ff4d5a">プレスの口火を待つ</text>
+  </g>
+
+  <!-- Ordnung (bottom) -->
+  <rect x="740" y="745" width="440" height="165" fill="#000032" stroke="#fff" stroke-width="4"/>
+  <text x="960" y="815" text-anchor="middle" class="w6" font-size="60">Ordnung</text>
+  <text x="960" y="857" text-anchor="middle" class="w6" font-size="30">bzw. Torverteidigung</text>
+  <text x="960" y="894" text-anchor="middle" class="w8" font-size="26">陣形を整える or 自陣ゴールを守る</text>
+
+  <text x="960" y="962" text-anchor="middle" class="w6" font-size="26">(Alle hinter den Ball kommen, Vorwärtsverteidigungsbereitschaft)</text>
+  <text x="960" y="1004" text-anchor="middle" class="w8" font-size="28">（11人がボールの後方に構え、前方向へアタック態勢を取る）</text>
+</svg>
+<script>
+  // four clockwise arc arrows around the centre, like the book's grey cycle arrows
+  const cx = 960, cy = 560, r = 300, w = 46, NS = "http://www.w3.org/2000/svg";
+  const g = document.getElementById("arcs");
+  const pt = (a, rad) => [cx + rad * Math.cos(a * Math.PI / 180), cy + rad * Math.sin(a * Math.PI / 180)];
+  // [start, end] in degrees, 0 = right, clockwise
+  [[-62, -12], [12, 62], [118, 168], [192, 242]].forEach(([a0, a1]) => {
+    const ro = r + w / 2, ri = r - w / 2, head = 14;
+    const [x0o, y0o] = pt(a0, ro), [x1o, y1o] = pt(a1, ro), [x1i, y1i] = pt(a1, ri), [x0i, y0i] = pt(a0, ri);
+    const [tx, ty] = pt(a1 + head, r), [hx1, hy1] = pt(a1, ro + 26), [hx2, hy2] = pt(a1, ri - 26);
+    const p = document.createElementNS(NS, "path");
+    p.setAttribute("d", `M${x0o},${y0o} A${ro},${ro} 0 0,1 ${x1o},${y1o} L${hx1},${hy1} L${tx},${ty} L${hx2},${hy2} L${x1i},${y1i} A${ri},${ri} 0 0,0 ${x0i},${y0i} Z`);
+    p.setAttribute("fill", "#3b3d7e");
+    g.appendChild(p);
+  });
+</script>
+</body></html>
